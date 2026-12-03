@@ -747,6 +747,7 @@
         <setEntry value="org.w3c.dom.svg@default:default"/>
     </setAttribute>
     <setAttribute key="selected_workspace_bundles">
+        <setEntry value="biz.isphere.antcontrib@default:default"/>
         <setEntry value="com.jcrcmds.base.rse@default:default"/>
         <setEntry value="com.jcrcmds.base@default:default"/>
         <setEntry value="com.jcrcmds.core@default:default"/>
