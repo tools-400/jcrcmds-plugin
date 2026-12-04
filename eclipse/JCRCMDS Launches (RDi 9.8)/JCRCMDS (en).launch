@@ -27,7 +27,6 @@
     <stringAttribute key="pde.version" value="3.3"/>
     <stringAttribute key="product" value="com.ibm.rational.developer.ibmi.product.ide"/>
     <setAttribute key="selected_target_bundles">
-        <setEntry value="com.collabnet.subversion.merge@default:default"/>
         <setEntry value="com.google.gson@default:default"/>
         <setEntry value="com.ibm.cic.licensing.common.core@default:default"/>
         <setEntry value="com.ibm.cic.licensing.common.nl1@default:false"/>
@@ -48,6 +47,7 @@
         <setEntry value="com.ibm.cic.licensing.lum.nl1@default:false"/>
         <setEntry value="com.ibm.cic.licensing.lum.win32@default:false"/>
         <setEntry value="com.ibm.cic.licensing.lum@default:default"/>
+        <setEntry value="com.ibm.commoncomponents.branding@default:default"/>
         <setEntry value="com.ibm.commoncomponents.ccaas.core@default:default"/>
         <setEntry value="com.ibm.commoncomponents.codecoverage.core.exporters@default:default"/>
         <setEntry value="com.ibm.debug.daemon.core@default:default"/>
@@ -60,6 +60,8 @@
         <setEntry value="com.ibm.debug.pdt.codecoverage.core.nl1*7.1.5.202504211539@default:false"/>
         <setEntry value="com.ibm.debug.pdt.codecoverage.core.results@default:default"/>
         <setEntry value="com.ibm.debug.pdt.codecoverage.core@default:default"/>
+        <setEntry value="com.ibm.debug.pdt.codecoverage.i.doc.nl1@default:false"/>
+        <setEntry value="com.ibm.debug.pdt.codecoverage.i.doc@default:default"/>
         <setEntry value="com.ibm.debug.pdt.codecoverage.ui.launch.nl1@default:false"/>
         <setEntry value="com.ibm.debug.pdt.codecoverage.ui.launch@default:default"/>
         <setEntry value="com.ibm.debug.pdt.codecoverage.ui.view.nl1@default:false"/>
@@ -95,6 +97,7 @@
         <setEntry value="com.ibm.etools.iseries.cheatsheet.content@default:default"/>
         <setEntry value="com.ibm.etools.iseries.codecoverage.nls1@default:false"/>
         <setEntry value="com.ibm.etools.iseries.codecoverage@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.codedsn.doc@default:default"/>
         <setEntry value="com.ibm.etools.iseries.compare.nl1@default:false"/>
         <setEntry value="com.ibm.etools.iseries.compare@default:default"/>
         <setEntry value="com.ibm.etools.iseries.connectorservice.nl1@default:false"/>
@@ -104,6 +107,7 @@
         <setEntry value="com.ibm.etools.iseries.core.nl1@default:false"/>
         <setEntry value="com.ibm.etools.iseries.core@default:default"/>
         <setEntry value="com.ibm.etools.iseries.dds.nl1@default:false"/>
+        <setEntry value="com.ibm.etools.iseries.dds.tui.doc@default:default"/>
         <setEntry value="com.ibm.etools.iseries.dds.tui.nl1@default:false"/>
         <setEntry value="com.ibm.etools.iseries.dds.tui@default:default"/>
         <setEntry value="com.ibm.etools.iseries.dds.ui.nl1@default:false"/>
@@ -111,21 +115,34 @@
         <setEntry value="com.ibm.etools.iseries.dds@default:default"/>
         <setEntry value="com.ibm.etools.iseries.debug.core.nl1@default:false"/>
         <setEntry value="com.ibm.etools.iseries.debug.core@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.debug.doc@default:default"/>
         <setEntry value="com.ibm.etools.iseries.debug.nl1@default:false"/>
         <setEntry value="com.ibm.etools.iseries.debug@default:default"/>
         <setEntry value="com.ibm.etools.iseries.eclipseinfo.doc@default:default"/>
         <setEntry value="com.ibm.etools.iseries.edit.nl1@default:false"/>
         <setEntry value="com.ibm.etools.iseries.edit@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.getstart.doc@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.ilecbl.doc@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.ilecbl.ref.doc@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.ilerpg.doc@default:default"/>
         <setEntry value="com.ibm.etools.iseries.ilerpg.ref.f1.doc@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.install.doc@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.javatools.doc@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.jca.doc@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.langref.doc@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.langref2.doc@default:default"/>
         <setEntry value="com.ibm.etools.iseries.messages.f1.doc@default:default"/>
         <setEntry value="com.ibm.etools.iseries.migration.nl1@default:false"/>
         <setEntry value="com.ibm.etools.iseries.migration@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.perspective.doc@default:default"/>
         <setEntry value="com.ibm.etools.iseries.perspective.nl1@default:false"/>
         <setEntry value="com.ibm.etools.iseries.perspective@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.pgmgd.doc@default:default"/>
         <setEntry value="com.ibm.etools.iseries.preferences.index.doc@default:default"/>
         <setEntry value="com.ibm.etools.iseries.programverifiers.nl1@default:false"/>
         <setEntry value="com.ibm.etools.iseries.programverifiers@default:default"/>
         <setEntry value="com.ibm.etools.iseries.projects.core@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.projects.ibuild.doc@default:default"/>
         <setEntry value="com.ibm.etools.iseries.projects.nl1@default:false"/>
         <setEntry value="com.ibm.etools.iseries.projects@default:default"/>
         <setEntry value="com.ibm.etools.iseries.reconciler.nl1@default:false"/>
@@ -134,8 +151,11 @@
         <setEntry value="com.ibm.etools.iseries.remotebuild.styles.nl1@default:false"/>
         <setEntry value="com.ibm.etools.iseries.remotebuild.styles@default:default"/>
         <setEntry value="com.ibm.etools.iseries.remotebuild@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.resources.alt.doc@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.rpg400.doc@default:default"/>
         <setEntry value="com.ibm.etools.iseries.rpgle.parser.nl1@default:false"/>
         <setEntry value="com.ibm.etools.iseries.rpgle.parser@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.rse.doc@default:default"/>
         <setEntry value="com.ibm.etools.iseries.rse.ui.nl1@default:false"/>
         <setEntry value="com.ibm.etools.iseries.rse.ui@default:default"/>
         <setEntry value="com.ibm.etools.iseries.services.ifs.nl1@default:false"/>
@@ -146,10 +166,16 @@
         <setEntry value="com.ibm.etools.iseries.subsystems.ifs@default:default"/>
         <setEntry value="com.ibm.etools.iseries.subsystems.qsys.nl1@default:false"/>
         <setEntry value="com.ibm.etools.iseries.subsystems.qsys@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.toolbox.doc@default:default"/>
         <setEntry value="com.ibm.etools.iseries.toolbox.nl1@default:false"/>
         <setEntry value="com.ibm.etools.iseries.toolbox@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.troubleshoot.doc@default:default"/>
+        <setEntry value="com.ibm.etools.iseries.webtools.doc@default:default"/>
         <setEntry value="com.ibm.etools.power.cobol.edit.nl1@default:false"/>
         <setEntry value="com.ibm.etools.power.cobol.edit@default:default"/>
+        <setEntry value="com.ibm.etools.power.rse.doc@default:default"/>
+        <setEntry value="com.ibm.etools.ptc.api.doc@default:default"/>
+        <setEntry value="com.ibm.etools.ptc.rdi.doc@default:default"/>
         <setEntry value="com.ibm.etools.systems.application.model.edit.nl1@default:false"/>
         <setEntry value="com.ibm.etools.systems.application.model.edit@default:default"/>
         <setEntry value="com.ibm.etools.systems.application.model.nl1@default:false"/>
@@ -198,6 +224,10 @@
         <setEntry value="com.ibm.ibmi.sql.parser.rpg@default:default"/>
         <setEntry value="com.ibm.ibmi.sql.parser@default:default"/>
         <setEntry value="com.ibm.icu@default:default"/>
+        <setEntry value="com.ibm.iseries.xd.doc@default:default"/>
+        <setEntry value="com.ibm.iseries.xd.ref.doc@default:default"/>
+        <setEntry value="com.ibm.lpex.doc.isv@default:default"/>
+        <setEntry value="com.ibm.lpex.doc.user@default:default"/>
         <setEntry value="com.ibm.lpex.nl1@default:false"/>
         <setEntry value="com.ibm.lpex.parsers.basic.nl1@default:false"/>
         <setEntry value="com.ibm.lpex.parsers.basic@default:default"/>
@@ -219,11 +249,10 @@
         <setEntry value="com.ibm.rational.developer.ibmi.product@default:default"/>
         <setEntry value="com.ibm.rational.developer.ibmi.rpgtools.lumfeature@default:default"/>
         <setEntry value="com.jcraft.jsch@default:default"/>
-        <setEntry value="com.linoma.rpgtoolbox@default:default"/>
         <setEntry value="com.sun.el@default:default"/>
         <setEntry value="com.sun.jna.platform@default:default"/>
         <setEntry value="com.sun.jna@default:default"/>
-        <setEntry value="com.trilead.ssh2@default:default"/>
+        <setEntry value="db2@default:default"/>
         <setEntry value="jakarta.servlet-api@default:default"/>
         <setEntry value="javaewah@default:default"/>
         <setEntry value="javax.annotation@default:default"/>
@@ -734,12 +763,6 @@
         <setEntry value="org.sf.feeling.decompiler.source.attach@default:default"/>
         <setEntry value="org.sf.feeling.decompiler@default:default"/>
         <setEntry value="org.slf4j.api@default:default"/>
-        <setEntry value="org.tigris.subversion.clientadapter.javahl.win64@default:false"/>
-        <setEntry value="org.tigris.subversion.clientadapter.javahl@default:default"/>
-        <setEntry value="org.tigris.subversion.clientadapter@default:default"/>
-        <setEntry value="org.tigris.subversion.subclipse.core@default:default"/>
-        <setEntry value="org.tigris.subversion.subclipse.graph@default:default"/>
-        <setEntry value="org.tigris.subversion.subclipse.ui@default:default"/>
         <setEntry value="org.tukaani.xz@default:default"/>
         <setEntry value="org.w3c.css.sac@default:default"/>
         <setEntry value="org.w3c.dom.events@default:default"/>
@@ -747,7 +770,6 @@
         <setEntry value="org.w3c.dom.svg@default:default"/>
     </setAttribute>
     <setAttribute key="selected_workspace_bundles">
-        <setEntry value="biz.isphere.antcontrib@default:default"/>
         <setEntry value="com.jcrcmds.base.rse@default:default"/>
         <setEntry value="com.jcrcmds.base@default:default"/>
         <setEntry value="com.jcrcmds.core@default:default"/>
