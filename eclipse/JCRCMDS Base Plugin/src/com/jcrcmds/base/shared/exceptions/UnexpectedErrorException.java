@@ -21,8 +21,8 @@ public class UnexpectedErrorException extends Exception {
     @Override
     public String getMessage() {
         if (super.getCause() == null) {
-            return Messages
-                .bind(Messages.UnexpectedErrorException, Messages.No_further_information_available_Check_the_Eclipse_error_log_for_details);
+            return Messages.bind(Messages.UnexpectedErrorException,
+                Messages.No_further_information_available_Check_the_Eclipse_error_log_for_details);
         } else {
             return Messages.bind(Messages.UnexpectedErrorException, super.getCause().getMessage());
         }

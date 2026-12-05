@@ -242,8 +242,8 @@ public class JCRHFDConverter {
         }
     }
 
-    private void initializeFileMember(AS400File as400File, String member, String memberType, String text) throws IOException, InterruptedException,
-        AS400SecurityException, CommandFailureException {
+    private void initializeFileMember(AS400File as400File, String member, String memberType, String text)
+        throws IOException, InterruptedException, AS400SecurityException, CommandFailureException {
 
         // Clear file member
         // Monitor message ID "CPC3101" - Member cleared
@@ -255,8 +255,8 @@ public class JCRHFDConverter {
             getCommandChangeSourceMemberTypeAndText(getLibraryName(as400File), as400File.getFileName(), member, memberType, text), "CPC3201");
     }
 
-    private void createFile(AS400File as400File, int recordLength) throws IOException, InterruptedException, AS400SecurityException,
-        CommandFailureException {
+    private void createFile(AS400File as400File, int recordLength)
+        throws IOException, InterruptedException, AS400SecurityException, CommandFailureException {
 
         // Monitor message ID "CPC7301" - File created
         executeCommand(as400File, getCommandCrtSrcPf(getLibraryName(as400File), as400File.getFileName(), recordLength), "CPC7301");
@@ -267,8 +267,8 @@ public class JCRHFDConverter {
         as400File.addPhysicalFileMember(member, ""); //$NON-NLS-1$
     }
 
-    private void checkRecordLength(AS400File as400File, int requiredRecordLength) throws AS400Exception, AS400SecurityException,
-        InterruptedException, IOException, DataTruncationException {
+    private void checkRecordLength(AS400File as400File, int requiredRecordLength)
+        throws AS400Exception, AS400SecurityException, InterruptedException, IOException, DataTruncationException {
 
         int actualRecordLength = getRecordLength(as400File);
         if (actualRecordLength < requiredRecordLength) {
@@ -312,8 +312,8 @@ public class JCRHFDConverter {
         }
     }
 
-    private void executeCommand(AS400File as400File, String command, String... monitoredMessageIDs) throws IOException, InterruptedException,
-        AS400SecurityException, CommandFailureException {
+    private void executeCommand(AS400File as400File, String command, String... monitoredMessageIDs)
+        throws IOException, InterruptedException, AS400SecurityException, CommandFailureException {
 
         boolean isError = false;
 

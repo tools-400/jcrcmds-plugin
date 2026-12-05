@@ -88,7 +88,7 @@ import org.eclipse.core.runtime.NullProgressMonitor;
  * </p>
  * 
  * <pre>
- * @param monitor the progress monitor to use for reporting progress to the user. It is the caller's responsibility
+ * &#64;param monitor the progress monitor to use for reporting progress to the user. It is the caller's responsibility
  *        to call done() on the given monitor. Accepts <code>null</code>, indicating that no progress should be
  *        reported and that the operation cannot be cancelled.
  * </pre>
@@ -112,7 +112,8 @@ import org.eclipse.core.runtime.NullProgressMonitor;
  * </p>
  * 
  * <pre>
- * // param monitor the progress monitor to use for reporting progress to the user.
+ * // param monitor the progress monitor to use for reporting progress to the
+ * // user.
  * // It is the caller's responsibility
  * // to call done() on the given monitor. Accepts &lt;code&gt;null&lt;/code&gt;, indicating
  * // that no progress should be
@@ -144,9 +145,9 @@ import org.eclipse.core.runtime.NullProgressMonitor;
  * </p>
  * 
  * <pre>
- * // param monitor the progress monitor to use for reporting progress to the user,
- * // or &lt;code&gt;null&lt;/code&gt; indicating
- * // that no progress should be reported and the operation cannot be cancelled.
+ * // param monitor the progress monitor to use for reporting progress to the
+ * // user, or &lt;code&gt;null&lt;/code&gt; indicating that no progress should be reported
+ * // and the operation cannot be cancelled.
  * //
  * void doSomething(IProgressMonitor monitor) {
  *     // Convert the given monitor into a progress instance
@@ -187,8 +188,8 @@ import org.eclipse.core.runtime.NullProgressMonitor;
  *         doSomeWork(progress.newChild(50));
  *     }
  * 
- *     // Don't report any work, but ensure that we have 50 ticks remaining on the
- *     // progress monitor.
+ *     // Don't report any work, but ensure that we have 50 ticks remaining on
+ *     // the progress monitor.
  *     // If we already consumed 50 ticks in the above branch, this is a no-op.
  *     // Otherwise, the remaining
  *     // space in the monitor is redistributed into 50 ticks.
@@ -208,9 +209,8 @@ import org.eclipse.core.runtime.NullProgressMonitor;
  *     // Use 50% of the progress to do some work
  *     doSomeWork(progress.newChild(50));
  * } else {
- *     // Bad: Causes the progress monitor to appear to start at 50%, wasting half
- *     // of the
- *     // space in the monitor.
+ *     // Bad: Causes the progress monitor to appear to start at 50%, wasting
+ *     // half of the space in the monitor.
  *     progress.worked(50);
  * }
  * </pre>
@@ -238,8 +238,8 @@ import org.eclipse.core.runtime.NullProgressMonitor;
  *         doWorkOnElement(next, loopProgress.newChild(1));
  *     }
  * 
- *     // Use the remaining 30% of the progress monitor to do some work outside the
- *     // loop
+ *     // Use the remaining 30% of the progress monitor to do some work outside
+ *     // the loop
  *     doSomeWork(progress.newChild(30));
  * }
  * </pre>
@@ -259,8 +259,8 @@ import org.eclipse.core.runtime.NullProgressMonitor;
  * 
  *     while (node != null) {
  *         // Regardless of the amount of progress reported so far,
- *         // use 0.01% of the space remaining in the monitor to process the next
- *         // node.
+ *         // use 0.01% of the space remaining in the monitor to process the
+ *         // next node.
  *         progress.setWorkRemaining(10000);
  * 
  *         doWorkOnElement(node, progress.newChild(1));
