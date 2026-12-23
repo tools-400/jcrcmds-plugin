@@ -24,7 +24,7 @@
     <stringAttribute key="org.eclipse.jdt.launching.JRE_CONTAINER" value="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/Java_17"/>
     <stringAttribute key="org.eclipse.jdt.launching.PROGRAM_ARGUMENTS" value="-os ${target.os} -ws ${target.ws} -arch ${target.arch} -nl en -consoleLog"/>
     <stringAttribute key="org.eclipse.jdt.launching.SOURCE_PATH_PROVIDER" value="org.eclipse.pde.ui.workbenchClasspathProvider"/>
-    <stringAttribute key="org.eclipse.jdt.launching.VM_ARGUMENTS" value="-Dorg.eclipse.swt.graphics.Resource.reportNonDisposed=true -Diagentbridge.port=39799 -Diagentbridge.uiTools=true -Diagentbridge.serverName=rdi099test"/>
+    <stringAttribute key="org.eclipse.jdt.launching.VM_ARGUMENTS" value="-Dorg.eclipse.swt.graphics.Resource.reportNonDisposed=true -Djavax.net.ssl.trustStoreType=Windows-ROOT -Djavax.net.ssl.trustStore=NONE -Diagentbridge.port=39799 -Diagentbridge.uiTools=true -Diagentbridge.serverName=rdi099test"/>
     <booleanAttribute key="pde.generated.config" value="false"/>
     <stringAttribute key="pde.version" value="3.3"/>
     <stringAttribute key="product" value="com.ibm.rational.developer.ibmi.product.ide"/>
@@ -351,8 +351,10 @@
         <setEntry value="org.apache.lucene.analysis-common@default:default"/>
         <setEntry value="org.apache.lucene.analysis-smartcn@default:default"/>
         <setEntry value="org.apache.lucene.core@default:default"/>
-        <setEntry value="org.apache.sshd.osgi@default:default"/>
-        <setEntry value="org.apache.sshd.sftp@default:default"/>
+        <setEntry value="org.apache.sshd.osgi*2.15.0@default:default"/>
+        <setEntry value="org.apache.sshd.osgi*2.20.0@default:default"/>
+        <setEntry value="org.apache.sshd.sftp*2.15.0@default:default"/>
+        <setEntry value="org.apache.sshd.sftp*2.20.0@default:default"/>
         <setEntry value="org.apache.wsil4j@default:default"/>
         <setEntry value="org.apache.xerces@default:default"/>
         <setEntry value="org.apache.xml.resolver@default:default"/>
